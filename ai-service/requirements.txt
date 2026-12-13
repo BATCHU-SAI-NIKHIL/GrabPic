@@ -20,7 +20,8 @@ h11==0.16.0
 humanfriendly==10.0
 idna==3.11
 ImageIO==2.37.3
-insightface==0.7.3
+insightface==0.7.3 ; sys_platform != "win32"
+insightface==1.0.1 ; sys_platform == "win32"
 joblib==1.5.3
 kiwisolver==1.5.0
 lazy-loader==0.5
